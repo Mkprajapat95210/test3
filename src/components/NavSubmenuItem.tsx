@@ -1,0 +1,1 @@
+import { Link } from 'react-router-dom';interface NavSubmenuItemProps { link: string; text: string; }const NavSubmenuItem: React.FC<NavSubmenuItemProps> = ({ link, text }) => { return (<li className="nav-submenu__item"><Link to={link} className="nav-submenu__link"> {text}</Link></li>); }; export default NavSubmenuItem;

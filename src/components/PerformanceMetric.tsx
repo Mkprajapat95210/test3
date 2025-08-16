@@ -1,0 +1,1 @@
+interface PerformanceMetricProps { className: string; text: string; count: string; } export default function PerformanceMetric(props: PerformanceMetricProps) { return (<div className={`performance-content__item ${props.className || ''}`}><span className="performance-content__text font-18">{props.text}</span><h4 className="performance-content__count">{props.count}</h4></div>); }

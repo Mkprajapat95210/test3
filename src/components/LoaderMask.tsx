@@ -1,0 +1,1 @@
+import { Link } from 'react-router-dom';interface LoaderMaskProps { } export default function LoaderMask(props: LoaderMaskProps) { return (<div className="loader-mask"><div className="loader"><div></div><div></div></div></div>); }
